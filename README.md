@@ -213,6 +213,13 @@ npm run build
 
 ---
 
+## Results 
+
+<div align="center">
+  <img src="public/images/image.png" alt="WayCode Result Screenshots" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);" />
+</div>
+
+
 ## 📄 License & Attribution
 
 WayCode is open-source software licensed under the [MIT License](LICENSE).
